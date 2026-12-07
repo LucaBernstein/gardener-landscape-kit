@@ -40,6 +40,7 @@ _Appears in:_
 | Field | Description | Default | Validation |
 | --- | --- | --- | --- |
 | `name` _string_ | Name is the name of the component to enable. |  |  |
+| `targetDirectory` _string_ | TargetDirectory overrides the component's directory relative to components/ under the base or landscape target.<br />If empty, the default is used. Not supported for flux or github. |  | Optional: \{\} <br /> |
 
 
 #### DefaultVersionsUpdateStrategy
@@ -216,5 +217,3 @@ _Appears in:_
 | --- | --- | --- | --- |
 | `defaultVersionsUpdateStrategy` _[DefaultVersionsUpdateStrategy](#defaultversionsupdatestrategy)_ | UpdateStrategy determines whether the versions in the default vector should be updated from the release branch on resolve.<br />Possible values are "Disabled" (default) and "ReleaseBranch". |  | Optional: \{\} <br /> |
 | `checkMode` _[VersionCheckMode](#versioncheckmode)_ | CheckMode determines the behavior when the tool version doesn't match the gardener-landscape-kit version in the component vector.<br />Possible values are "Strict" (default) and "Warning".<br />In strict mode, version mismatches cause errors. In warning mode, only warnings are logged. |  | Optional: \{\} <br /> |
-
-
